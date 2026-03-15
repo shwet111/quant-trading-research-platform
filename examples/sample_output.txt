@@ -1,0 +1,8 @@
+Backtest Results
+-----------------------
+Total Trades: 54
+Win Rate: 31.48 %
+Profit Factor: 0.77
+Sharpe Ratio: -0.01
+Max Drawdown: 17.39 %
+Final Capital: 4517.95
