@@ -5,10 +5,10 @@ def generate_signal(score, df, trend_direction):
 
     threshold = 60
 
-    if not trend_direction:
-        return "NO_TRADE"
-
-    if score >= threshold:
+    if trend_direction and score >= threshold:
         return "BUY"
+        
+    if not trend_direction and score >= threshold:
+        return "SELL"
 
     return "NO_TRADE"

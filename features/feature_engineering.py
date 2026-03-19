@@ -6,7 +6,8 @@ def generate_features(df):
 
     df["momentum"] = df["close"] - df["close"].shift(5)
 
-    df["breakout"] = df["high"] > df["high"].shift(1)
+    df["breakout_up"] = df["high"] > df["high"].shift(1)
+    df["breakout_down"] = df["low"] < df["low"].shift(1)
 
     df["trend_strength"] = df["adx"]
 
