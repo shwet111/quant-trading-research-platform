@@ -1,0 +1,30 @@
+{
+  "asset_class": "commodity",
+  "symbol": "GOLD",
+  "exchange": "MCX",
+  "entry_timeframe": "15m",
+  "trend_timeframe": "1h",
+  "data_bars": 2000,
+  
+  "capital_settings": {
+    "initial_capital": 200000,
+    "risk_per_trade": 0.01,
+    "leverage_allowed": 10
+  },
+  
+  "market_mechanics": {
+    "tick_size": 1.0,
+    "lot_size": 100,
+    "slip_comm_amount": 50, 
+    "trading_hours": "09:00-23:30"
+  },
+  
+  "strategy_parameters": {
+    "ema_fast": 20,
+    "ema_slow": 50,
+    "rsi_period": 14,
+    "atr_period": 14,
+    "volume_ma": 20,
+    "signal_score_threshold": 65
+  }
+}

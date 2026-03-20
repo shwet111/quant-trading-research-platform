@@ -1,0 +1,12 @@
+{
+    "initial_capital": 5000,
+    "current_cash": 5000.0,
+    "realized_pnl": 0.0,
+    "open_positions": {
+        "NIFTY": {
+            "side": "SELL",
+            "size": 1,
+            "entry_price": 23130.023460546876
+        }
+    }
+}

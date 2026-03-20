@@ -1,0 +1,30 @@
+{
+  "asset_class": "forex",
+  "symbol": "EURUSD",
+  "exchange": "OANDA",
+  "entry_timeframe": "15m",
+  "trend_timeframe": "1h",
+  "data_bars": 3000,
+  
+  "capital_settings": {
+    "initial_capital": 10000,
+    "risk_per_trade": 0.01,
+    "leverage_allowed": 50
+  },
+  
+  "market_mechanics": {
+    "pip_size": 0.0001,
+    "lot_size": 100000,
+    "spread_cost_pips": 1.5,
+    "trading_hours": "24/5"
+  },
+  
+  "strategy_parameters": {
+    "ema_fast": 20,
+    "ema_slow": 50,
+    "rsi_period": 14,
+    "atr_period": 14,
+    "volume_ma": 20,
+    "signal_score_threshold": 65
+  }
+}

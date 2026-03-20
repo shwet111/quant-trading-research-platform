@@ -1,0 +1,30 @@
+{
+  "asset_class": "indian_equity",
+  "symbol": "NIFTY",
+  "exchange": "NSE",
+  "entry_timeframe": "5m",
+  "trend_timeframe": "15m",
+  "data_bars": 2000,
+  
+  "capital_settings": {
+    "initial_capital": 5000,
+    "risk_per_trade": 0.01,
+    "leverage_allowed": 1
+  },
+  
+  "market_mechanics": {
+    "tick_size": 0.05,
+    "lot_size": 1,
+    "slip_comm_pct": 0.0002, 
+    "trading_hours": "09:15-15:30"
+  },
+  
+  "strategy_parameters": {
+    "ema_fast": 20,
+    "ema_slow": 50,
+    "rsi_period": 14,
+    "atr_period": 14,
+    "volume_ma": 20,
+    "signal_score_threshold": 65
+  }
+}
